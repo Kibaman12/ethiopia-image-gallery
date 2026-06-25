@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethiopian Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Ethiopian Gallery</h1>
+  <input type="search" id="searchInput" placeholder="Search…">
+</header>
+
+<nav class="filters">
+  <input type="radio" name="filter" id="f-all"     value="all"     hidden checked>
+  <input type="radio" name="filter" id="f-culture" value="culture" hidden>
+  <input type="radio" name="filter" id="f-cities"  value="cities"  hidden>
+  <input type="radio" name="filter" id="f-food"    value="food"    hidden>
+  <input type="radio" name="filter" id="f-nature"  value="nature"  hidden>
+
+  <label for="f-all">All</label>
+  <label for="f-culture">Culture</label>
+  <label for="f-cities">Cities</label>
+  <label for="f-food">Food</label>
+  <label for="f-nature">Nature</label>
+</nav>
+
+<main class="grid">
+
+  <div class="card" data-cat="culture" data-title="coffee ceremony">
+    <img src="img/culture-01.jpg" alt="Ethiopian coffee ceremony" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Coffee Ceremony</span>
+      <span class="card-cat">Culture</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="culture" data-title="timkat festival">
+    <img src="img/culture-02.jpg" alt="Timkat festival celebration" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Timkat Festival</span>
+      <span class="card-cat">Culture</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="culture" data-title="surma tribe body painting">
+    <img src="img/culture-03.jpg" alt="Surma tribe body painting" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Surma Body Art</span>
+      <span class="card-cat">Culture</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="culture" data-title="lalibela priest">
+    <img src="img/culture-04.jpg" alt="Lalibela Orthodox priest" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Lalibela Priest</span>
+      <span class="card-cat">Culture</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="cities" data-title="addis ababa skyline">
+    <img src="img/cities-01.jpg" alt="Addis Ababa skyline" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Addis Ababa Skyline</span>
+      <span class="card-cat">Cities</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="cities" data-title="mercato market addis">
+    <img src="img/cities-02.jpg" alt="Mercato market Addis Ababa" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Mercato Market</span>
+      <span class="card-cat">Cities</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="cities" data-title="harar old city walls">
+    <img src="img/cities-03.jpg" alt="Harar old city walls" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Harar Old City</span>
+      <span class="card-cat">Cities</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="cities" data-title="axum obelisks">
+    <img src="img/cities-04.jpg" alt="Axum obelisks" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Axum Obelisks</span>
+      <span class="card-cat">Cities</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="food" data-title="injera wot traditional food">
+    <img src="img/food-01.jpg" alt="Injera and wot" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Injera &amp; Wot</span>
+      <span class="card-cat">Food</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="food" data-title="ethiopian coffee buna">
+    <img src="img/food-02.jpg" alt="Ethiopian buna coffee" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Buna (Coffee)</span>
+      <span class="card-cat">Food</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="food" data-title="kitfo beef dish">
+    <img src="img/food-03.jpg" alt="Ethiopian kitfo dish" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Kitfo</span>
+      <span class="card-cat">Food</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="food" data-title="spice market berbere">
+    <img src="img/food-04.jpg" alt="Ethiopian spice market" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Spice Market</span>
+      <span class="card-cat">Food</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="nature" data-title="simien mountains landscape">
+    <img src="img/nature-01.jpg" alt="Simien Mountains" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Simien Mountains</span>
+      <span class="card-cat">Nature</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="nature" data-title="danakil depression salt flats">
+    <img src="img/nature-02.jpg" alt="Danakil Depression" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Danakil Depression</span>
+      <span class="card-cat">Nature</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="nature" data-title="blue nile falls tis abay">
+    <img src="img/nature-03.jpg" alt="Blue Nile Falls" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Blue Nile Falls</span>
+      <span class="card-cat">Nature</span>
+    </div>
+  </div>
+
+  <div class="card" data-cat="nature" data-title="gelada baboon endemic ethiopia">
+    <img src="img/nature-04.jpg" alt="Gelada baboon" loading="lazy" width="600" height="450">
+    <div class="overlay">
+      <span class="card-title">Gelada Baboon</span>
+      <span class="card-cat">Nature</span>
+    </div>
+  </div>
+
+</main>
+
+<p class="no-results" id="noResults">No images found.</p>
+
+<div class="lightbox" id="lightbox">
+  <div class="lb-backdrop" id="lbBackdrop"></div>
+  <div class="lb-box">
+    <button class="lb-close" id="lbClose">&#10005;</button>
+    <button class="lb-arrow prev" id="lbPrev">&#8592;</button>
+    <button class="lb-arrow next" id="lbNext">&#8594;</button>
+    <img id="lbImg" src="" alt="">
+    <div class="lb-info">
+      <span id="lbTitle"></span>
+      <span id="lbCat"></span>
+      <span id="lbCount"></span>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
